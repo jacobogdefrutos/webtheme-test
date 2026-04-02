@@ -1,0 +1,192 @@
+<section class="ingredients-section" id="ingredients">
+  <div class="ingredients-header fade-up">
+    <div class="ingredients-eyebrow">{{ section.settings.eyebrow }}</div>
+    <h2 class="ingredients-title">
+      {{ section.settings.title_line_1 }} <em>{{ section.settings.title_line_2 }}</em>
+    </h2>
+  </div>
+  <div class="ingredients-grid">
+
+    <div class="ingredient-card fade-up">
+      <div class="ingredient-number">01</div>
+      <div class="ingredient-name">{{ section.settings.ing_1_name }}</div>
+      <div class="ingredient-latin">{{ section.settings.ing_1_latin }}</div>
+      <p class="ingredient-desc">{{ section.settings.ing_1_desc }}</p>
+    </div>
+
+    <div class="ingredient-card fade-up fade-up-delay-1">
+      <div class="ingredient-number">02</div>
+      <div class="ingredient-name">{{ section.settings.ing_2_name }}</div>
+      <div class="ingredient-latin">{{ section.settings.ing_2_latin }}</div>
+      <p class="ingredient-desc">{{ section.settings.ing_2_desc }}</p>
+    </div>
+
+    <div class="ingredient-card fade-up fade-up-delay-2">
+      <div class="ingredient-number">03</div>
+      <div class="ingredient-name">{{ section.settings.ing_3_name }}</div>
+      <div class="ingredient-latin">{{ section.settings.ing_3_latin }}</div>
+      <p class="ingredient-desc">{{ section.settings.ing_3_desc }}</p>
+    </div>
+
+    <div class="ingredient-card fade-up">
+      <div class="ingredient-number">04</div>
+      <div class="ingredient-name">{{ section.settings.ing_4_name }}</div>
+      <div class="ingredient-latin">{{ section.settings.ing_4_latin }}</div>
+      <p class="ingredient-desc">{{ section.settings.ing_4_desc }}</p>
+    </div>
+
+    <div class="ingredient-card fade-up fade-up-delay-1">
+      <div class="ingredient-number">05</div>
+      <div class="ingredient-name">{{ section.settings.ing_5_name }}</div>
+      <div class="ingredient-latin">{{ section.settings.ing_5_latin }}</div>
+      <p class="ingredient-desc">{{ section.settings.ing_5_desc }}</p>
+    </div>
+
+    <div class="ingredient-card fade-up fade-up-delay-2">
+      <div class="ingredient-number">06</div>
+      <div class="ingredient-name">{{ section.settings.ing_6_name }}</div>
+      <div class="ingredient-latin">{{ section.settings.ing_6_latin }}</div>
+      <p class="ingredient-desc">{{ section.settings.ing_6_desc }}</p>
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Ingredients",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow text",
+      "default": "What's Inside"
+    },
+    {
+      "type": "text",
+      "id": "title_line_1",
+      "label": "Heading line 1",
+      "default": "Every drop,"
+    },
+    {
+      "type": "text",
+      "id": "title_line_2",
+      "label": "Heading line 2 (italic)",
+      "default": "intentional."
+    },
+    {
+      "type": "text",
+      "id": "ing_1_name",
+      "label": "Ingredient 1 — Name",
+      "default": "Centella Asiatica"
+    },
+    {
+      "type": "text",
+      "id": "ing_1_latin",
+      "label": "Ingredient 1 — Latin name",
+      "default": "Centella asiatica leaf extract"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_1_desc",
+      "label": "Ingredient 1 — Description",
+      "default": "A revered healing botanical used for centuries in Asian skincare. Rich in triterpenoids that dramatically accelerate skin repair and visibly calm redness in minutes."
+    },
+    {
+      "type": "text",
+      "id": "ing_2_name",
+      "label": "Ingredient 2 — Name",
+      "default": "Hyaluronic Acid"
+    },
+    {
+      "type": "text",
+      "id": "ing_2_latin",
+      "label": "Ingredient 2 — Latin name",
+      "default": "Sodium hyaluronate"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_2_desc",
+      "label": "Ingredient 2 — Description",
+      "default": "Multi-weight molecules that penetrate at different skin depths — surface plumping and deep hydration delivered simultaneously — holding up to 1000× their weight in water."
+    },
+    {
+      "type": "text",
+      "id": "ing_3_name",
+      "label": "Ingredient 3 — Name",
+      "default": "Green Tea Extract"
+    },
+    {
+      "type": "text",
+      "id": "ing_3_latin",
+      "label": "Ingredient 3 — Latin name",
+      "default": "Camellia sinensis leaf extract"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_3_desc",
+      "label": "Ingredient 3 — Description",
+      "default": "Packed with polyphenols and EGCG, it neutralises free radicals, controls excess sebum, and delivers a gentle anti-inflammatory action your skin will feel immediately."
+    },
+    {
+      "type": "text",
+      "id": "ing_4_name",
+      "label": "Ingredient 4 — Name",
+      "default": "Niacinamide"
+    },
+    {
+      "type": "text",
+      "id": "ing_4_latin",
+      "label": "Ingredient 4 — Latin name",
+      "default": "Nicotinamide (Vitamin B3)"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_4_desc",
+      "label": "Ingredient 4 — Description",
+      "default": "The multi-tasking vitamin that minimises pores, fades discolouration, boosts ceramide production, and regulates oil — all while being exceptionally gentle on sensitive skin."
+    },
+    {
+      "type": "text",
+      "id": "ing_5_name",
+      "label": "Ingredient 5 — Name",
+      "default": "Ceramides"
+    },
+    {
+      "type": "text",
+      "id": "ing_5_latin",
+      "label": "Ingredient 5 — Latin name",
+      "default": "Ceramide NP, AP, EOP"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_5_desc",
+      "label": "Ingredient 5 — Description",
+      "default": "Lipid molecules that mirror the skin's own barrier structure. Replenish depleted ceramides lost from UV exposure, harsh cleansing, or environmental stress."
+    },
+    {
+      "type": "text",
+      "id": "ing_6_name",
+      "label": "Ingredient 6 — Name",
+      "default": "Vitamin C"
+    },
+    {
+      "type": "text",
+      "id": "ing_6_latin",
+      "label": "Ingredient 6 — Latin name",
+      "default": "Ascorbyl glucoside"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_6_desc",
+      "label": "Ingredient 6 — Description",
+      "default": "A stable, slow-release form of vitamin C that brightens skin tone, stimulates collagen synthesis, and protects against oxidative damage — without the sensitivity of pure ascorbic acid."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Ingredients"
+    }
+  ]
+}
+{% endschema %}

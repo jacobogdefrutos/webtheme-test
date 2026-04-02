@@ -1,0 +1,59 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Jaki's Health",
+    "theme_version": "1.0.0",
+    "theme_author": "Jaki's Health",
+    "theme_documentation_url": "",
+    "theme_support_url": ""
+  },
+  {
+    "name": "Colors",
+    "settings": [
+      {
+        "type": "color",
+        "id": "color_forest",
+        "label": "Primary (Forest Green)",
+        "default": "#2B4A2B"
+      },
+      {
+        "type": "color",
+        "id": "color_forest_deep",
+        "label": "Primary Dark",
+        "default": "#1A2E1A"
+      },
+      {
+        "type": "color",
+        "id": "color_sage",
+        "label": "Accent (Sage)",
+        "default": "#7A9E6E"
+      },
+      {
+        "type": "color",
+        "id": "color_cream",
+        "label": "Background (Cream)",
+        "default": "#F2EDE3"
+      }
+    ]
+  },
+  {
+    "name": "Social",
+    "settings": [
+      {
+        "type": "url",
+        "id": "social_instagram",
+        "label": "Instagram URL"
+      },
+      {
+        "type": "url",
+        "id": "social_facebook",
+        "label": "Facebook URL"
+      },
+      {
+        "type": "url",
+        "id": "social_tiktok",
+        "label": "TikTok URL"
+      }
+    ]
+  }
+]

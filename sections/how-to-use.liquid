@@ -1,0 +1,138 @@
+<section class="how-section">
+  <div class="how-inner">
+    <div class="how-left fade-up">
+      <div class="how-eyebrow">{{ section.settings.eyebrow }}</div>
+      <h2 class="how-title">
+        {{ section.settings.title_line_1 }}<br/>
+        {{ section.settings.title_line_2 }} <em>{{ section.settings.title_line_3 }}</em>
+      </h2>
+      <p class="how-desc">{{ section.settings.description }}</p>
+    </div>
+    <div class="steps-list fade-up fade-up-delay-1">
+
+      <div class="step-item">
+        <div class="step-num">01</div>
+        <div class="step-content">
+          <div class="step-title">{{ section.settings.step_1_title }}</div>
+          <p class="step-desc">{{ section.settings.step_1_desc }}</p>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-num">02</div>
+        <div class="step-content">
+          <div class="step-title">{{ section.settings.step_2_title }}</div>
+          <p class="step-desc">{{ section.settings.step_2_desc }}</p>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-num">03</div>
+        <div class="step-content">
+          <div class="step-title">{{ section.settings.step_3_title }}</div>
+          <p class="step-desc">{{ section.settings.step_3_desc }}</p>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-num">04</div>
+        <div class="step-content">
+          <div class="step-title">{{ section.settings.step_4_title }}</div>
+          <p class="step-desc">{{ section.settings.step_4_desc }}</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "How to Use",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow text",
+      "default": "Application"
+    },
+    {
+      "type": "text",
+      "id": "title_line_1",
+      "label": "Heading line 1",
+      "default": "How to use"
+    },
+    {
+      "type": "text",
+      "id": "title_line_2",
+      "label": "Heading line 2",
+      "default": "your"
+    },
+    {
+      "type": "text",
+      "id": "title_line_3",
+      "label": "Heading line 3 (italic)",
+      "default": "hero."
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "The SOS Hero Rescue Spray is designed for every moment — morning ritual, mid-day refresh, or evening recovery. No rules, just skin that always wins."
+    },
+    {
+      "type": "text",
+      "id": "step_1_title",
+      "label": "Step 1 title",
+      "default": "Cleanse & Tone"
+    },
+    {
+      "type": "textarea",
+      "id": "step_1_desc",
+      "label": "Step 1 description",
+      "default": "Begin with clean skin. Pat dry gently — never rub. Your skin barrier starts here."
+    },
+    {
+      "type": "text",
+      "id": "step_2_title",
+      "label": "Step 2 title",
+      "default": "Mist from 20–30cm"
+    },
+    {
+      "type": "textarea",
+      "id": "step_2_desc",
+      "label": "Step 2 description",
+      "default": "Hold the bottle at arm's length and spray in a sweeping motion across the entire face. Eyes closed."
+    },
+    {
+      "type": "text",
+      "id": "step_3_title",
+      "label": "Step 3 title",
+      "default": "Press, Don't Wipe"
+    },
+    {
+      "type": "textarea",
+      "id": "step_3_desc",
+      "label": "Step 3 description",
+      "default": "Use clean fingertips or a soft cloth to gently press the mist into your skin. This activates absorption without disrupting barrier function."
+    },
+    {
+      "type": "text",
+      "id": "step_4_title",
+      "label": "Step 4 title",
+      "default": "Layer & Lock"
+    },
+    {
+      "type": "textarea",
+      "id": "step_4_desc",
+      "label": "Step 4 description",
+      "default": "Follow with your serum, moisturiser, or SPF — or use as a final setting spray over makeup. Re-mist throughout the day whenever skin needs it."
+    }
+  ],
+  "presets": [
+    {
+      "name": "How to Use"
+    }
+  ]
+}
+{% endschema %}

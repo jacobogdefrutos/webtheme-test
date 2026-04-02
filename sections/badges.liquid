@@ -1,0 +1,51 @@
+<div class="badges-strip">
+  {%- for i in (1..5) -%}
+    {%- assign badge_key = 'badge_' | append: i -%}
+    {%- if section.settings[badge_key] != blank -%}
+      <div class="badge-item"><div class="badge-dot"></div> {{ section.settings[badge_key] }}</div>
+    {%- endif -%}
+  {%- endfor -%}
+</div>
+
+{% schema %}
+{
+  "name": "Badges Strip",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge_1",
+      "label": "Badge 1",
+      "default": "Dermatologist Tested"
+    },
+    {
+      "type": "text",
+      "id": "badge_2",
+      "label": "Badge 2",
+      "default": "Vegan & Cruelty-Free"
+    },
+    {
+      "type": "text",
+      "id": "badge_3",
+      "label": "Badge 3",
+      "default": "Natural Botanicals"
+    },
+    {
+      "type": "text",
+      "id": "badge_4",
+      "label": "Badge 4",
+      "default": "Clean Formula"
+    },
+    {
+      "type": "text",
+      "id": "badge_5",
+      "label": "Badge 5",
+      "default": "100% Recyclable Packaging"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Badges Strip"
+    }
+  ]
+}
+{% endschema %}

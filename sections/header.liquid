@@ -1,0 +1,66 @@
+<nav id="mainNav">
+  <a class="nav-logo" href="{{ routes.root_url }}">
+    {%- if section.settings.logo != blank -%}
+      <img src="{{ section.settings.logo | img_url: '80x80' }}" alt="{{ shop.name }}" />
+    {%- else -%}
+      {{ 'logo.png' | asset_url | img_tag: shop.name, 'width="38" height="38"' }}
+    {%- endif -%}
+    <span class="nav-brand">{{ section.settings.brand_name | default: shop.name }}</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#story">{{ section.settings.link_1_label | default: 'Our Story' }}</a></li>
+    <li><a href="#benefits">{{ section.settings.link_2_label | default: 'Benefits' }}</a></li>
+    <li><a href="#ingredients">{{ section.settings.link_3_label | default: 'Ingredients' }}</a></li>
+    <li><a href="#reviews">{{ section.settings.link_4_label | default: 'Reviews' }}</a></li>
+  </ul>
+  <a href="#buy" class="btn-nav">{{ section.settings.cta_label | default: 'Shop Now' }}</a>
+</nav>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo image"
+    },
+    {
+      "type": "text",
+      "id": "brand_name",
+      "label": "Brand name",
+      "default": "Jaki's Health"
+    },
+    {
+      "type": "text",
+      "id": "link_1_label",
+      "label": "Nav link 1 label",
+      "default": "Our Story"
+    },
+    {
+      "type": "text",
+      "id": "link_2_label",
+      "label": "Nav link 2 label",
+      "default": "Benefits"
+    },
+    {
+      "type": "text",
+      "id": "link_3_label",
+      "label": "Nav link 3 label",
+      "default": "Ingredients"
+    },
+    {
+      "type": "text",
+      "id": "link_4_label",
+      "label": "Nav link 4 label",
+      "default": "Reviews"
+    },
+    {
+      "type": "text",
+      "id": "cta_label",
+      "label": "CTA button label",
+      "default": "Shop Now"
+    }
+  ]
+}
+{% endschema %}

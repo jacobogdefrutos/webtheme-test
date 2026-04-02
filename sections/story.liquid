@@ -1,0 +1,98 @@
+<section class="story-section" id="story">
+  <div class="fade-up">
+    <div class="story-eyebrow">{{ section.settings.eyebrow }}</div>
+    <h2 class="story-title">
+      {{ section.settings.title_line_1 }} <em>{{ section.settings.title_line_2 }}</em><br/>
+      {{ section.settings.title_line_3 }}
+    </h2>
+    <p class="story-body">{{ section.settings.body_1 }}</p>
+    <p class="story-body" style="margin-top:16px">{{ section.settings.body_2 }}</p>
+  </div>
+  <div class="story-right fade-up fade-up-delay-2">
+    <div class="story-image-frame">
+      {%- if section.settings.product_image != blank -%}
+        <img
+          src="{{ section.settings.product_image | img_url: '720x' }}"
+          alt="{{ section.settings.subtitle }}"
+          class="story-product-img"
+        />
+      {%- else -%}
+        <img
+          src="{{ 'test-product.png' | asset_url }}"
+          alt="{{ section.settings.eyebrow }}"
+          class="story-product-img"
+        />
+      {%- endif -%}
+      <div class="story-stat-badge">
+        <div class="stat-number">{{ section.settings.stat_number }}</div>
+        <div class="stat-label">{{ section.settings.stat_label }}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Story",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow text",
+      "default": "Our Philosophy"
+    },
+    {
+      "type": "text",
+      "id": "title_line_1",
+      "label": "Heading — line 1",
+      "default": "Skincare that"
+    },
+    {
+      "type": "text",
+      "id": "title_line_2",
+      "label": "Heading — line 2 (italic)",
+      "default": "rescues"
+    },
+    {
+      "type": "text",
+      "id": "title_line_3",
+      "label": "Heading — line 3",
+      "default": "more than just skin."
+    },
+    {
+      "type": "textarea",
+      "id": "body_1",
+      "label": "Body paragraph 1",
+      "default": "Created for the moments your skin reaches out for help — post-flight, mid-city rush, after a sleepless night — the SOS Hero Rescue Facial Spray was formulated to respond instantly."
+    },
+    {
+      "type": "textarea",
+      "id": "body_2",
+      "label": "Body paragraph 2",
+      "default": "We believe that the best skincare doesn't interrupt your day. It supports it. A single mist delivers a concentrated blend of soothing botanicals, barrier-protecting actives, and deep hydration that your skin can actually feel."
+    },
+    {
+      "type": "image_picker",
+      "id": "product_image",
+      "label": "Product image (box/packaging)"
+    },
+    {
+      "type": "text",
+      "id": "stat_number",
+      "label": "Stat number",
+      "default": "94%"
+    },
+    {
+      "type": "text",
+      "id": "stat_label",
+      "label": "Stat label",
+      "default": "Saw visible results in 7 days"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Story"
+    }
+  ]
+}
+{% endschema %}

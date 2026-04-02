@@ -1,0 +1,133 @@
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">{{ section.settings.eyebrow }}</div>
+    <h1 class="hero-title">
+      {{ section.settings.title_line_1 }}<br/>
+      <em>{{ section.settings.title_line_2 }}</em>
+    </h1>
+    <p class="hero-subtitle">{{ section.settings.subtitle }}</p>
+    <p class="hero-body">{{ section.settings.body }}</p>
+    <div class="hero-actions">
+      <a href="{{ section.settings.primary_button_url }}" class="btn-primary">{{ section.settings.primary_button_label }}</a>
+      <a href="{{ section.settings.ghost_button_url }}" class="btn-ghost">
+        {{ section.settings.ghost_button_label }}
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-product-wrap">
+      {%- if section.settings.product_image != blank -%}
+        <img
+          src="{{ section.settings.product_image | img_url: '560x' }}"
+          alt="{{ section.settings.subtitle }}"
+          class="hero-product-img"
+        />
+      {%- else -%}
+        <img
+          src="{{ 'test-product-bottle.png' | asset_url }}"
+          alt="{{ section.settings.subtitle }}"
+          class="hero-product-img"
+        />
+      {%- endif -%}
+    </div>
+    <div class="hero-product-tag">
+      <span class="hero-tag-label">{{ section.settings.product_tag_label }}</span>
+      <div class="hero-tag-price"><span>$</span>{{ section.settings.price }}</div>
+    </div>
+  </div>
+  <div class="hero-scroll-indicator">
+    <div class="scroll-line"></div>
+    {{ section.settings.scroll_label | default: 'Scroll to explore' }}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow text",
+      "default": "Hero Rescue Collection"
+    },
+    {
+      "type": "text",
+      "id": "title_line_1",
+      "label": "Heading line 1",
+      "default": "Your Skin's"
+    },
+    {
+      "type": "text",
+      "id": "title_line_2",
+      "label": "Heading line 2 (italic)",
+      "default": "Daily Hero."
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "SOS Hero Rescue Facial Spray"
+    },
+    {
+      "type": "textarea",
+      "id": "body",
+      "label": "Body text",
+      "default": "A lightweight, fast-absorbing mist that floods skin with botanical actives — instantly calming, deeply hydrating, and visibly restoring — whenever your skin needs rescuing most."
+    },
+    {
+      "type": "text",
+      "id": "primary_button_label",
+      "label": "Primary button label",
+      "default": "Shop Now — $38"
+    },
+    {
+      "type": "url",
+      "id": "primary_button_url",
+      "label": "Primary button URL"
+    },
+    {
+      "type": "text",
+      "id": "ghost_button_label",
+      "label": "Ghost button label",
+      "default": "Discover the story"
+    },
+    {
+      "type": "url",
+      "id": "ghost_button_url",
+      "label": "Ghost button URL"
+    },
+    {
+      "type": "image_picker",
+      "id": "product_image",
+      "label": "Product image (bottle)"
+    },
+    {
+      "type": "text",
+      "id": "product_tag_label",
+      "label": "Product tag label",
+      "default": "100ml · Natural Formula"
+    },
+    {
+      "type": "text",
+      "id": "price",
+      "label": "Price (number only)",
+      "default": "38"
+    },
+    {
+      "type": "text",
+      "id": "scroll_label",
+      "label": "Scroll indicator text",
+      "default": "Scroll to explore"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero"
+    }
+  ]
+}
+{% endschema %}

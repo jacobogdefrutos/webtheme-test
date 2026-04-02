@@ -1,0 +1,156 @@
+<section class="testimonials-section" id="reviews">
+  <div class="testimonials-inner">
+    <div class="testimonials-header fade-up">
+      <div class="testimonials-eyebrow">{{ section.settings.eyebrow }}</div>
+      <h2 class="testimonials-title">{{ section.settings.title_line_1 }} <em>{{ section.settings.title_line_2 }}</em></h2>
+    </div>
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card fade-up">
+        <div class="testimonial-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testimonial-quote">{{ section.settings.review_1_quote }}</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">{{ section.settings.review_1_initials }}</div>
+          <div class="author-info">
+            <div class="author-name">{{ section.settings.review_1_name }}</div>
+            <div class="author-tag">{{ section.settings.review_1_tag }}</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card featured fade-up fade-up-delay-1">
+        <div class="testimonial-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testimonial-quote">{{ section.settings.review_2_quote }}</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: rgba(242,237,227,0.15); color: #F2EDE3">{{ section.settings.review_2_initials }}</div>
+          <div class="author-info">
+            <div class="author-name">{{ section.settings.review_2_name }}</div>
+            <div class="author-tag" style="color: #A8C49A">{{ section.settings.review_2_tag }}</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-up fade-up-delay-2">
+        <div class="testimonial-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testimonial-quote">{{ section.settings.review_3_quote }}</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">{{ section.settings.review_3_initials }}</div>
+          <div class="author-info">
+            <div class="author-name">{{ section.settings.review_3_name }}</div>
+            <div class="author-tag">{{ section.settings.review_3_tag }}</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Testimonials",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow text",
+      "default": "Real Results"
+    },
+    {
+      "type": "text",
+      "id": "title_line_1",
+      "label": "Heading line 1",
+      "default": "What our community"
+    },
+    {
+      "type": "text",
+      "id": "title_line_2",
+      "label": "Heading line 2 (italic)",
+      "default": "says."
+    },
+    {
+      "type": "textarea",
+      "id": "review_1_quote",
+      "label": "Review 1 — Quote",
+      "default": "I spray this on during my commute and by the time I arrive at the office my skin looks like I had a full night's sleep. I don't know how it works, I just know it does."
+    },
+    {
+      "type": "text",
+      "id": "review_1_initials",
+      "label": "Review 1 — Initials",
+      "default": "SE"
+    },
+    {
+      "type": "text",
+      "id": "review_1_name",
+      "label": "Review 1 — Name",
+      "default": "Sophie E."
+    },
+    {
+      "type": "text",
+      "id": "review_1_tag",
+      "label": "Review 1 — Tag",
+      "default": "Verified Buyer · London"
+    },
+    {
+      "type": "textarea",
+      "id": "review_2_quote",
+      "label": "Review 2 — Quote (featured)",
+      "default": "As someone with rosacea-prone skin, finding products that don't flare me up is genuinely hard. This is the first facial spray I've used that actively calms my skin rather than irritating it."
+    },
+    {
+      "type": "text",
+      "id": "review_2_initials",
+      "label": "Review 2 — Initials",
+      "default": "MR"
+    },
+    {
+      "type": "text",
+      "id": "review_2_name",
+      "label": "Review 2 — Name",
+      "default": "Maya R."
+    },
+    {
+      "type": "text",
+      "id": "review_2_tag",
+      "label": "Review 2 — Tag",
+      "default": "Verified Buyer · New York"
+    },
+    {
+      "type": "textarea",
+      "id": "review_3_quote",
+      "label": "Review 3 — Quote",
+      "default": "I travel 200+ days a year. This spray has replaced three products in my toiletry bag. My skin stays hydrated on 14-hour flights now — something no other product has managed."
+    },
+    {
+      "type": "text",
+      "id": "review_3_initials",
+      "label": "Review 3 — Initials",
+      "default": "JK"
+    },
+    {
+      "type": "text",
+      "id": "review_3_name",
+      "label": "Review 3 — Name",
+      "default": "James K."
+    },
+    {
+      "type": "text",
+      "id": "review_3_tag",
+      "label": "Review 3 — Tag",
+      "default": "Verified Buyer · Singapore"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Testimonials"
+    }
+  ]
+}
+{% endschema %}

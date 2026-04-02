@@ -1,0 +1,99 @@
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo-wrap">
+          {%- if section.settings.logo != blank -%}
+            <img src="{{ section.settings.logo | img_url: '64x64' }}" alt="{{ shop.name }}" />
+          {%- else -%}
+            {{ 'logo.png' | asset_url | img_tag: shop.name, 'width="32" height="32"' }}
+          {%- endif -%}
+          <span class="footer-brand-name">{{ section.settings.brand_name | default: shop.name }}</span>
+        </div>
+        <p class="footer-tagline">{{ section.settings.tagline }}</p>
+      </div>
+
+      <div>
+        <div class="footer-col-title">{{ section.settings.col_1_title }}</div>
+        <ul class="footer-links">
+          <li><a href="#">SOS Facial Spray</a></li>
+          <li><a href="#">All Products</a></li>
+          <li><a href="#">Bundles</a></li>
+          <li><a href="#">Gift Sets</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">{{ section.settings.col_2_title }}</div>
+        <ul class="footer-links">
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Ingredients</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">{{ section.settings.col_3_title }}</div>
+        <ul class="footer-links">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping &amp; Returns</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Stockists</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copy">&copy; {{ 'now' | date: '%Y' }} {{ shop.name }}. All rights reserved.</div>
+      <div class="footer-legal">
+        <a href="{{ routes.root_url }}pages/privacy-policy">Privacy Policy</a>
+        <a href="{{ routes.root_url }}pages/terms-of-service">Terms of Use</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Footer logo"
+    },
+    {
+      "type": "text",
+      "id": "brand_name",
+      "label": "Brand name",
+      "default": "Jaki's Health"
+    },
+    {
+      "type": "textarea",
+      "id": "tagline",
+      "label": "Brand tagline",
+      "default": "Clean, intentional skincare made with botanicals that your skin can actually trust."
+    },
+    {
+      "type": "text",
+      "id": "col_1_title",
+      "label": "Column 1 heading",
+      "default": "Shop"
+    },
+    {
+      "type": "text",
+      "id": "col_2_title",
+      "label": "Column 2 heading",
+      "default": "Learn"
+    },
+    {
+      "type": "text",
+      "id": "col_3_title",
+      "label": "Column 3 heading",
+      "default": "Support"
+    }
+  ]
+}
+{% endschema %}
